@@ -97,7 +97,7 @@ My work spans designing analytics pipelines, translating domain context into fea
 
 ## ⟡ Featured Work
 
-### 🔹 [Realtime Consumer Behavior and Pattern Analysis](https://github.com/Harshchoubey55/Realtime-Consumer-Behavior-and-Pattern-Analysis)
+### 🔹 [Realtime Consumer Behavior and Pattern Analysis](https://github.com/Harshchoubey55/Consumer-Behavior-Analysis)
 > Behavioral analytics · Real-time + batch pipelines · Decision-oriented insights
 
 An internal analytics system built around a dummy web application to capture user interaction data and generate **descriptive insights, predictive signals, and prescriptive recommendations** using both real-time and batch pipelines.
@@ -156,8 +156,6 @@ A transformer-based NLP system for automatic **summarization of news articles an
 <img src="https://github-readme-stats.vercel.app/api?username=Harshchoubey55&show_icons=true&theme=tokyonight&hide_border=true&title_color=00d4ff&icon_color=7fff8c&text_color=c8d6e5" width="49%"/>
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshchoubey55&layout=compact&theme=tokyonight&hide_border=true&title_color=00d4ff&text_color=c8d6e5" width="42%"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Harshchoubey55&theme=tokyo-night&hide_border=true&color=00d4ff&line=7fff8c&point=ffffff&area=true" width="100%"/>
 
 </div>
 
