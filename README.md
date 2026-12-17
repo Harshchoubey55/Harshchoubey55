@@ -19,7 +19,8 @@
 
 ```python
 harsh = {
-    "status"    : "Final-year B.Tech Computer Science Hons. AIML student @ Manipal University Jaipur",
+    "status"    : "B.Tech (Honours) CSE (AIML) graduate, Manipal University Jaipur, 2026",
+    "researching": "How to test LLM agents: golden datasets, tool-failure injection and retrieval evaluation",
     "focus"     : ["Data-driven systems", "Behavioral analytics", "Spatial reasoning"],
     "building"  : "End-to-end intelligent systems",
     "exploring" : ["Agentic AI", "Automation", "MLOps", "Full-stack development"],
@@ -96,6 +97,15 @@ My work spans designing analytics pipelines, translating domain context into fea
 ---
 
 ## ⟡ Featured Work
+
+### 🔹 [Engineering Knowledge Platform](https://github.com/Harshchoubey55/eng-knowledge-platform) *(current)*
+> LLM agents · MCP tools · RAG · Evaluation
+
+A question-answering and bug-triage assistant for hardware engineering teams, built on a synthetic chip-design document set. It answers from versioned documents with citations, and its LangGraph agents ask a person before any write action. Most of the work went into testing it: a golden question set, injected tool failures, prompt-injection checks and a regression gate that runs in CI.
+
+`Python` `LangGraph` `MCP` `FastAPI` `PostgreSQL + pgvector` `pytest`
+
+---
 
 ### 🔹 [Realtime Consumer Behavior and Pattern Analysis](https://github.com/Harshchoubey55/Consumer-Behavior-Analysis)
 > Behavioral analytics · Real-time + batch pipelines · Decision-oriented insights
