@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 610" width="900" height="610" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<ellipse cx="315" cy="318" rx="290" ry="165" transform="rotate(40 315 318)" fill="#2a9d8f" fill-opacity="0.1" stroke="#2a9d8f" stroke-width="1.5" stroke-opacity="0.85"/>
+<ellipse cx="405" cy="263" rx="290" ry="165" transform="rotate(40 405 263)" fill="#4c6ef5" fill-opacity="0.1" stroke="#4c6ef5" stroke-width="1.5" stroke-opacity="0.85"/>
+<ellipse cx="495" cy="263" rx="290" ry="165" transform="rotate(-40 495 263)" fill="#e07a5f" fill-opacity="0.1" stroke="#e07a5f" stroke-width="1.5" stroke-opacity="0.85"/>
+<ellipse cx="585" cy="318" rx="290" ry="165" transform="rotate(-40 585 318)" fill="#c9a227" fill-opacity="0.1" stroke="#c9a227" stroke-width="1.5" stroke-opacity="0.85"/>
+<circle cx="48" cy="584" r="5" fill="#2a9d8f"/>
+<text x="59" y="588" font-size="13.5" font-weight="600" fill="#24292f">DocLens <tspan font-weight="400" font-size="12" fill="#57606a">receipt AI</tspan></text>
+<circle cx="205" cy="584" r="5" fill="#4c6ef5"/>
+<text x="216" y="588" font-size="13.5" font-weight="600" fill="#24292f">Knowledge Platform <tspan font-weight="400" font-size="12" fill="#57606a">agents + RAG</tspan></text>
+<circle cx="465" cy="584" r="5" fill="#e07a5f"/>
+<text x="476" y="588" font-size="13.5" font-weight="600" fill="#24292f">CertiScan <tspan font-weight="400" font-size="12" fill="#57606a">certificate OCR</tspan></text>
+<circle cx="669" cy="584" r="5" fill="#c9a227"/>
+<text x="680" y="588" font-size="13.5" font-weight="600" fill="#24292f">Capstone <tspan font-weight="400" font-size="12" fill="#57606a">store analytics</tspan></text>
+<text x="448" y="364" text-anchor="middle" font-size="12.5" fill="#24292f" font-weight="600">Python</text>
+<text x="316" y="312" text-anchor="middle" font-size="12.5" fill="#24292f">SQLAlchemy</text>
+<text x="316" y="328" text-anchor="middle" font-size="12.5" fill="#24292f">pytest</text>
+<text x="236" y="185" text-anchor="middle" font-size="12.5" fill="#24292f">FastAPI</text>
+<text x="236" y="200" text-anchor="middle" font-size="12.5" fill="#24292f">Pydantic</text>
+<text x="236" y="215" text-anchor="middle" font-size="12.5" fill="#24292f">LangGraph</text>
+<text x="616" y="412" text-anchor="middle" font-size="12.5" fill="#24292f">PostgreSQL</text>
+<text x="616" y="428" text-anchor="middle" font-size="12.5" fill="#24292f">Docker</text>
+<text x="364" y="82" text-anchor="middle" font-size="12.5" fill="#24292f">MCP</text>
+<text x="364" y="96" text-anchor="middle" font-size="12.5" fill="#24292f">pgvector</text>
+<text x="364" y="112" text-anchor="middle" font-size="12.5" fill="#24292f">ONNX</text>
+<text x="364" y="126" text-anchor="middle" font-size="12.5" fill="#24292f">RDF / SHACL</text>
+<text x="120" y="202" text-anchor="middle" font-size="12.5" fill="#24292f">LangChain</text>
+<text x="120" y="216" text-anchor="middle" font-size="12.5" fill="#24292f">Gemini</text>
+<text x="120" y="232" text-anchor="middle" font-size="12.5" fill="#24292f">PyTorch</text>
+<text x="120" y="246" text-anchor="middle" font-size="12.5" fill="#24292f">QLoRA</text>
+<text x="536" y="74" text-anchor="middle" font-size="12.5" fill="#24292f">Flask</text>
+<text x="536" y="89" text-anchor="middle" font-size="12.5" fill="#24292f">OpenCV</text>
+<text x="536" y="104" text-anchor="middle" font-size="12.5" fill="#24292f">YOLOv8</text>
+<text x="536" y="119" text-anchor="middle" font-size="12.5" fill="#24292f">EasyOCR</text>
+<text x="536" y="134" text-anchor="middle" font-size="12.5" fill="#24292f">Tesseract</text>
+<text x="780" y="202" text-anchor="middle" font-size="12.5" fill="#24292f">Next.js</text>
+<text x="780" y="216" text-anchor="middle" font-size="12.5" fill="#24292f">Node.js</text>
+<text x="780" y="232" text-anchor="middle" font-size="12.5" fill="#24292f">Redis</text>
+<text x="780" y="246" text-anchor="middle" font-size="12.5" fill="#24292f">scikit-learn</text>
+</svg>

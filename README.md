@@ -8,6 +8,11 @@ Python developer working on LLM agents, RAG and how to test them. B.Tech (Honour
 
 ## Projects
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/venn-dark.svg">
+  <img alt="Venn diagram of the tech used across DocLens, Engineering Knowledge Platform, CertiScan and the capstone. Python is in all four; SQLAlchemy and pytest in three; FastAPI, Pydantic and LangGraph shared by DocLens and the Knowledge Platform; PostgreSQL and Docker shared by the Knowledge Platform and the capstone." src="assets/venn-light.svg" width="100%">
+</picture>
+
 **[Engineering Knowledge Platform](https://github.com/Harshchoubey55/eng-knowledge-platform)** (current)\
 A question-answering and bug-triage assistant for hardware engineering teams, built on a synthetic chip-design document set. It answers from versioned documents with citations, and its LangGraph agents ask a person before any write action. Most of the work went into testing it: a golden question set, injected tool failures, prompt-injection checks and a regression gate that runs in CI.\
 `Python` `LangGraph` `MCP` `FastAPI` `PostgreSQL + pgvector` `pytest`
